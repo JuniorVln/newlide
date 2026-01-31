@@ -19,6 +19,9 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "New Life | Revolução em Saúde e Prosperidade",
   description: "Acesse a tecnologia nutricional mais avançada do mercado e construa um legado de prosperidade. New Life: O futuro do bem-estar.",
+  icons: {
+    icon: "/Assets/Images/favicon.png",
+  },
 };
 
 export default function RootLayout({
